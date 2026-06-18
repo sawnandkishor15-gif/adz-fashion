@@ -3,7 +3,7 @@
 // ==========================================
 
 const CONFIG = {
-    API_URL: 'https://improved-garbanzo-p7j5gj4vj6qjhvx9-5000.app.github.dev/api'
+    API_URL: 'https://adz-fashion-final.onrender.com/api'
     };
 
     const Auth = {
